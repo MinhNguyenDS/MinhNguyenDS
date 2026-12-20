@@ -22,7 +22,22 @@
   
 <h3 align="left">Languages and Libraries</h3>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=py,r,ts,tensorflow,sklearn,pandas,numpy,spark,qdrant,postgres,mongodb,docker,azure,aws,jenkins" /> <!-- opencv,cassandra,kafka -->
+  <img src="img/skills/python.svg" height="48" alt="Python" />
+  <img src="img/skills/r.svg" height="48" alt="R" />
+  <img src="img/skills/typescript.svg" height="48" alt="TypeScript" />
+  <img src="img/skills/tensorflow.svg" height="48" alt="TensorFlow" />
+  <img src="img/skills/scikitlearn.svg" height="48" alt="scikit-learn" />
+  <img src="img/skills/pandas.svg" height="48" alt="Pandas" />
+  <img src="img/skills/numpy.svg" height="48" alt="NumPy" />
+  <img src="img/skills/spark.svg" height="48" alt="Spark" />
+  <img src="img/skills/qdrant.svg" height="48" alt="Qdrant" />
+  <img src="img/skills/postgresql.svg" height="48" alt="PostgreSQL" />
+  <img src="img/skills/mongodb.svg" height="48" alt="MongoDB" />
+  <img src="img/skills/docker.svg" height="48" alt="Docker" />
+  <img src="img/skills/azure.svg" height="48" alt="Azure" />
+  <img src="img/skills/aws.svg" height="48" alt="AWS" />
+  <img src="img/skills/jenkins.svg" height="48" alt="Jenkins" />
+  <!-- opencv,cassandra,kafka -->
 </p>
 
 <h3 align="left">Favorite Books</h3>
